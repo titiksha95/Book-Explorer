@@ -24,6 +24,8 @@ This archive contains a ready starter project for the **Book Explorer** assignme
    - `npm install`
    - `npm run dev`
    - Open Vite's URL (usually http://localhost:5173)
+     
+<img width="1888" height="853" alt="image" src="https://github.com/user-attachments/assets/2170b7d4-472c-4de3-a569-6f30c615712d" />
 
 Notes:
 - If you don't configure MongoDB, backend will read `scraper/books.json`.
