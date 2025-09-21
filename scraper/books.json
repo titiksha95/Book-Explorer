@@ -1,0 +1,11 @@
+[
+  {
+    "title": "A Light in the Attic",
+    "price": 51.77,
+    "inStock": true,
+    "availabilityText": "In stock (22 available)",
+    "rating": 3,
+    "detailUrl": "https://books.toscrape.com/catalogue/a-light-in-the-attic_1000/index.html",
+    "thumbnail": "https://books.toscrape.com/media/cache/xx/yy/sample.jpg"
+  }
+]
